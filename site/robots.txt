@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://filrouge.onrender.com/sitemap.xml
+Sitemap: https://filrouge-kn6h.onrender.com/sitemap.xml

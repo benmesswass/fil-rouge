@@ -10,7 +10,7 @@ const { registerSocketApi } = require('./transport/socketApi');
 
 const PUBLIC_DIR = path.join(__dirname, '..', 'public');
 // Site vitrine statique (règles, FAQ) : toujours éveillé, c'est lui qu'on présente aux moteurs de recherche.
-const SITE_URL = 'https://filrouge.onrender.com';
+const SITE_URL = 'https://filrouge-kn6h.onrender.com';
 
 function createApp({ logger = createLogger({ level: process.env.LOG_LEVEL || 'info' }), timing, rng } = {}) {
   const metrics = createMetrics();
