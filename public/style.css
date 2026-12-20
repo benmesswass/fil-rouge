@@ -164,5 +164,5 @@ input[type=text]:focus { border-color: var(--yellow); outline: none; }
 .result h2 { font-size: clamp(40px, 11vw, 56px); }
 .log { padding-left: 22px; display: grid; gap: 4px; color: var(--muted); }
 .log li:first-child { color: var(--ink); }
-.foot { margin-top: 22px; font-size: 13px; color: var(--muted); text-align: center; }
+.foot { margin-top: 22px; font-size: 13px; color: var(--muted); text-align: center; line-height: 1.8; }
 .foot a { color: var(--muted); }
