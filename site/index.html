@@ -19,6 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Fil Rouge", "url": "https://filrouge-kn6h.onrender.com/", "inLanguage": "fr"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Fil Rouge", "url": "https://filrouge-kn6h.onrender.com/", "description": "Désamorcez une bombe en équipe, chacun sur son téléphone : un jeu coopératif de déduction en ligne, de 2 à 5 joueurs. Gratuit et sans inscription.", "image": "https://filrouge-kn6h.onrender.com/og.png", "inLanguage": "fr", "genre": "Coopératif, déduction", "gamePlatform": "Web browser", "playMode": "MultiPlayer", "isAccessibleForFree": true, "numberOfPlayers": {"@type": "QuantitativeValue", "minValue": 2, "maxValue": 5}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": "https://fil-rouge-siue.onrender.com/"}}</script>
 </head>
 <body>
 <div class="wrap">
@@ -49,5 +50,14 @@
 </footer>
 </div>
 <script src="/analytics.js"></script>
+<script>
+// Pré-réveil de l'app en arrière-plan, différé après le chargement de la page :
+// le clic « Jouer maintenant » arrive sur un serveur déjà réveillé.
+window.addEventListener('load', function () {
+  setTimeout(function () {
+    try { fetch('https://fil-rouge-siue.onrender.com/healthz', { mode: 'no-cors', cache: 'no-store' }).catch(function () {}); } catch (e) {}
+  }, 1200);
+});
+</script>
 </body>
 </html>
